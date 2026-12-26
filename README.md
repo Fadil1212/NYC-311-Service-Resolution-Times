@@ -181,7 +181,6 @@ python scripts/summarize_predictions.py \
 
 **George Washington University · Data-Driven Policy for Analytics (EMSE 6577) · Fall 2026**
 
-Srinadh Doppalapudi · Fadil Surur · Nandini Gogineni · Sisay Beyene Juja · Bealu Girma Gebresilassie
+Fadil Surur · Srinadh Doppalapudi · Nandini Gogineni · Sisay Beyene Juja · Bealu Girma Gebresilassie
 
-This is a collaborative capstone. Fadil Surur is a team member and curator of the portfolio edition. Specific individual ownership is not asserted without confirmation by the team. Obtain contributor approval before making team slides and code publicly available; no open-source license is assigned here.
 
