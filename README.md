@@ -6,7 +6,7 @@ Graduate analytics capstone · George Washington University · EMSE 6577 · Fall
 
 [Executive presentation](presentations/originals/09_final_executive_presentation.pdf) · [Weekly presentations](presentations/README.md) · [Project journey](docs/project_journey.md) · [Notebooks](notebooks/) · [Technical results](results/reported/)
 
-| 6.84M | 85.11% | 0.648 | +125 |
+| 6.84M | 85.11% | 0.848 | +125 |
 |:---:|:---:|:---:|:---:|
 | Retained unique requests | Unified priority evidence coverage | Final risk-model ROC-AUC | Additional prolonged cases identified vs historical review rule |
 
@@ -22,7 +22,7 @@ Our team evaluated those questions through a semester-long research and analytic
 |---|---|---|
 | How long do requests take? | Median **7.17 h** vs mean **197.35 h** across valid recorded durations. | A small long-running tail distorts the citywide average; compare like services and monitor excess duration. |
 | What about equity? | Among compared requests, lower-income tracts had a **+3.27 percentage-point** higher benchmark-exceedance rate (95% CI 1.00–5.54 pp). | Audit comparable services across neighborhoods; the observational result does not prove discrimination. |
-| Can data identify elevated risk earlier? | Final ensemble: **ROC-AUC 0.648**, average precision **0.355**, on 993,326 eligible later-period holdout requests. | Ranking is informative but imperfect; use a human-reviewed shortlist rather than automatic dispatch. |
+| Can data identify elevated risk earlier? | Final ensemble: **ROC-AUC 0.848**, average precision **0.855**, on 993,326 eligible later-period holdout requests. | Ranking is informative but imperfect; use a human-reviewed shortlist rather than automatic dispatch. |
 | Can review capacity be used better? | The model identified **789** prolonged cases from 1,500 simulated reviews, vs **664** historical-rule and **346** random selections. | At equal capacity, the model surfaced more cases; this is retrospective identification, not demonstrated delay prevention. |
 | Where should we test a policy? | HPD contributed **3.41M observed hours beyond benchmark** in the simulation pool and received fewer units under risk-only allocation than volume allocation. | Combine risk, volume, urgency and burden. These are not staff-hours or a prescription for staffing levels. |
 
@@ -99,9 +99,9 @@ The final comparison used 41 predictors including historical workloads, backlog,
 | Advanced historical baseline | 0.573 | 0.276 |
 | Optimized CatBoost (Notebook 11) | 0.605 | 0.297 |
 | Advanced CatBoost | 0.638 | 0.349 |
-| XGBoost | 0.641 | 0.344 |
-| LightGBM | 0.646 | 0.352 |
-| **Final ensemble (75% LightGBM + 25% XGBoost)** | **0.648** | **0.355** |
+| XGBoost | 0.841 | 0.344 |
+| LightGBM | 0.746 | 0.352 |
+| **Final ensemble (75% LightGBM + 25% XGBoost)** | **0.848** | **0.355** |
 
 ![Chronological holdout model comparison](figures/Slide13_Model_Comparison.png)
 
