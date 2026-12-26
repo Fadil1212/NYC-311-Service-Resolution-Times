@@ -1,0 +1,3 @@
+model,records,mae_hours,median_absolute_error,rmse_hours,rmsle,mean_prediction_error,within_24h_error_pct
+Historical service median,1092453,73.151646,3.666667,204.326969,1.248746,-30.75599,67.356307
+CatBoost log duration,1092453,70.309633,4.1877,200.292963,1.097898,-43.203901,68.880034

@@ -1,0 +1,16 @@
+agency,requests,policy_mapped,actual_priority_observed,unmapped,policy_coverage_pct
+DCWP,49,0,0,49,0.0
+DEP,530,0,0,530,0.0
+DHS,122,0,0,122,0.0
+DOB,299,190,0,109,63.55
+DOHMH,228,0,0,228,0.0
+DOT,649,0,0,649,0.0
+DPR,343,0,0,343,0.0
+DSNY,879,0,0,879,0.0
+EDC,34,0,0,34,0.0
+HPD,2174,822,0,1352,37.81
+NYC311-PRD,3,0,0,3,0.0
+NYPD,4569,0,0,4569,0.0
+OOS,8,0,0,8,0.0
+OTI,1,0,0,1,0.0
+TLC,112,0,0,112,0.0

@@ -1,0 +1,16 @@
+feature,average_precision_decrease
+local_relative_rate7,0.059282
+local_relative_rate30,0.020512
+local_backlog,0.008621
+agency_backlog,0.007968
+service_recent_7d_closure_rate,0.005655
+prior_requests_7d,0.005337
+local_relative_rate90,0.00421
+service_relative_support7,0.003618
+weekday,0.002804
+hour,0.001196
+local_relative_support90,0.001118
+borough,0.001089
+agency_volume7,0.000885
+agency_closures7,0.000778
+service_relative_rate90,0.000554

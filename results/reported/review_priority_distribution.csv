@@ -1,0 +1,20 @@
+strategy,priority,reviewed,identified
+Advanced model,High,1282,651
+Advanced model,Unknown,218,138
+Critical-first scenario,Critical,1222,177
+Critical-first scenario,High,240,121
+Critical-first scenario,Unknown,38,30
+Diversified advanced model,High,907,407
+Diversified advanced model,Routine,58,18
+Diversified advanced model,Unknown,535,322
+Historical,High,35,0
+Historical,Routine,121,18
+Historical,Unknown,1344,646
+Notebook 11 CatBoost,High,853,482
+Notebook 11 CatBoost,Lower,19,2
+Notebook 11 CatBoost,Routine,158,27
+Notebook 11 CatBoost,Unknown,470,223
+Random,Critical,17,1
+Random,High,951,208
+Random,Routine,150,41
+Random,Unknown,382,96

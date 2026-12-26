@@ -1,0 +1,6 @@
+outcome,matched_records,eligible,coverage_pct,strata,tract_clusters,gap,ci_lower,ci_upper,p_value,unit
+Closure duration,2880049,3078528,93.552795,7025,1100,-3.168868,-5.648516,-0.624052,0.015025,Geometric duration difference (%)
+Service P75,387388,408274,94.884318,767,1100,3.082972,1.044275,5.12167,0.003071,Percentage points
+Service P80,375261,396363,94.676092,727,1100,3.268856,1.000486,5.537226,0.004776,Percentage points
+Service P90,338979,354994,95.488656,586,1100,3.239591,1.558276,4.920906,0.000165,Percentage points
+Priority P80,373376,395226,94.471518,738,1100,3.688648,1.461366,5.91593,0.001191,Percentage points

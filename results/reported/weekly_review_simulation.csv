@@ -1,0 +1,7 @@
+strategy,weeks,reviewed,identified,precision_pct,capture_pct,lift
+Advanced model,15,1500,789,52.6,0.361671,2.270509
+Critical-first scenario,15,1500,328,21.866667,0.150353,0.943887
+Diversified advanced model,15,1500,747,49.8,0.342419,2.149645
+Historical,15,1500,664,44.266667,0.304372,1.910796
+Notebook 11 CatBoost,15,1500,734,48.933333,0.33646,2.112235
+Random,15,1500,346,23.066667,0.158604,0.995686
